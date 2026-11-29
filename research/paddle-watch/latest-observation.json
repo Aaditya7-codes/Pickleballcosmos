@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "observation_id": "PC-PADDLE-WATCH-20261125-230533Z",
-  "observed_at_utc": "2026-11-25T23:05:33Z",
+  "observation_id": "PC-PADDLE-WATCH-20261129-214554Z",
+  "observed_at_utc": "2026-11-29T21:45:54Z",
   "publisher": "Pickleball Cosmos Editorial",
   "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
   "source_of_record": {
@@ -13,19 +13,34 @@
     "approved_paddle_list": {
       "url": "https://equipment.usapickleball.org/paddle-list/",
       "http_status": 200,
-      "sha256_html": "3ac203851f58b33b55e0657422a42ace32018e90dd01bbd3d525083e8fbad5ff"
+      "sha256_html": "19bcbd67a748237b861030cbeb6763dd347bb4ffa956e3da26a1f670cbf08ffc"
     },
     "compliance_report": {
       "url": "https://equipment.usapickleball.org/compliance/",
       "http_status": 200,
-      "sha256_html": "84616df503b09679206e40f934ee978a8aef18473ff2057e5c0682baab6d44d8"
+      "sha256_html": "f169d17490df49b5fadc2adc279a76e81dd4db6ffd4b0e14773cafde91efe70e"
     }
   },
   "approved_list": {
     "display_start": 1,
     "display_end": 25,
-    "approved_list_total": 5442,
+    "approved_list_total": 5445,
     "recent_approvals": [
+      {
+        "manufacturer": "Kamito",
+        "model": "Alpha 3",
+        "added_date": "2026-11-29"
+      },
+      {
+        "manufacturer": "Vatic Pro",
+        "model": "V-Sol Ace Flash SH 16mm",
+        "added_date": "2026-11-29"
+      },
+      {
+        "manufacturer": "X SPAK",
+        "model": "GRITSAND 1.0",
+        "added_date": "2026-11-29"
+      },
       {
         "manufacturer": "RPM Pickleball",
         "model": "Diesel216",
@@ -113,7 +128,7 @@
       },
       {
         "manufacturer": "Enhance Pickleball",
-        "model": "Echo Hybrid",
+        "model": "Echo Elongated",
         "added_date": "2026-11-14"
       },
       {
@@ -123,7 +138,7 @@
       },
       {
         "manufacturer": "Enhance Pickleball",
-        "model": "Echo Elongated",
+        "model": "Echo Hybrid",
         "added_date": "2026-11-14"
       },
       {
@@ -134,21 +149,6 @@
       {
         "manufacturer": "SEPOIQ",
         "model": "PULSE SERIES",
-        "added_date": "2026-11-10"
-      },
-      {
-        "manufacturer": "SHREDD",
-        "model": "CHARGE PRO",
-        "added_date": "2026-11-10"
-      },
-      {
-        "manufacturer": "SXY",
-        "model": "Carbonator",
-        "added_date": "2026-11-10"
-      },
-      {
-        "manufacturer": "SXY",
-        "model": "Crazy Horse",
         "added_date": "2026-11-10"
       }
     ]
