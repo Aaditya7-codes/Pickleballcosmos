@@ -1,14 +1,12 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261125-230533Z`
-- Current observation: `PC-PADDLE-WATCH-20261129-214554Z`
-- Detected: `2026-11-29T21:45:54Z`
-- Approved-list total: `5442` → `5445` (+3)
+- Previous observation: `PC-PADDLE-WATCH-20261129-214554Z`
+- Current observation: `PC-PADDLE-WATCH-20261202-122657Z`
+- Detected: `2026-12-02T12:26:57Z`
+- Approved-list total: `5445` → `5447` (+2)
 
 ## New rows in monitored recent-approval window
-- 2026-11-29 — **X SPAK** — GRITSAND 1.0
-- 2026-11-29 — **Vatic Pro** — V-Sol Ace Flash SH 16mm
-- 2026-11-29 — **Kamito** — Alpha 3
+- None
 
 ## Compliance records added
 - None

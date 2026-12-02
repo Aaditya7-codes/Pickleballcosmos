@@ -1,46 +1,14 @@
 {
   "schema_version": "1.0",
-  "previous_observation_id": "PC-PADDLE-WATCH-20261125-230533Z",
-  "current_observation_id": "PC-PADDLE-WATCH-20261129-214554Z",
-  "detected_at_utc": "2026-11-29T21:45:54Z",
+  "previous_observation_id": "PC-PADDLE-WATCH-20261129-214554Z",
+  "current_observation_id": "PC-PADDLE-WATCH-20261202-122657Z",
+  "detected_at_utc": "2026-12-02T12:26:57Z",
   "has_substantive_change": true,
-  "new_rows_in_recent_approval_window": [
-    {
-      "manufacturer": "X SPAK",
-      "model": "GRITSAND 1.0",
-      "added_date": "2026-11-29"
-    },
-    {
-      "manufacturer": "Vatic Pro",
-      "model": "V-Sol Ace Flash SH 16mm",
-      "added_date": "2026-11-29"
-    },
-    {
-      "manufacturer": "Kamito",
-      "model": "Alpha 3",
-      "added_date": "2026-11-29"
-    }
-  ],
-  "rows_rolled_off_recent_approval_window": [
-    {
-      "manufacturer": "SXY",
-      "model": "Crazy Horse",
-      "added_date": "2026-11-10"
-    },
-    {
-      "manufacturer": "SXY",
-      "model": "Carbonator",
-      "added_date": "2026-11-10"
-    },
-    {
-      "manufacturer": "SHREDD",
-      "model": "CHARGE PRO",
-      "added_date": "2026-11-10"
-    }
-  ],
-  "approved_list_total_before": 5442,
-  "approved_list_total_after": 5445,
-  "approved_list_total_delta": 3,
+  "new_rows_in_recent_approval_window": [],
+  "rows_rolled_off_recent_approval_window": [],
+  "approved_list_total_before": 5445,
+  "approved_list_total_after": 5447,
+  "approved_list_total_delta": 2,
   "compliance_records_added": [],
   "compliance_records_no_longer_listed": [],
   "compliance_record_status_or_date_changes": [],

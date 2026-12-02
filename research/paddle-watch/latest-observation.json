@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "observation_id": "PC-PADDLE-WATCH-20261129-214554Z",
-  "observed_at_utc": "2026-11-29T21:45:54Z",
+  "observation_id": "PC-PADDLE-WATCH-20261202-122657Z",
+  "observed_at_utc": "2026-12-02T12:26:57Z",
   "publisher": "Pickleball Cosmos Editorial",
   "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
   "source_of_record": {
@@ -13,18 +13,18 @@
     "approved_paddle_list": {
       "url": "https://equipment.usapickleball.org/paddle-list/",
       "http_status": 200,
-      "sha256_html": "19bcbd67a748237b861030cbeb6763dd347bb4ffa956e3da26a1f670cbf08ffc"
+      "sha256_html": "7940a8173fa8de6d3cff0c56d69304538f4f79227ed691cf8eb6c73f8486f5ad"
     },
     "compliance_report": {
       "url": "https://equipment.usapickleball.org/compliance/",
       "http_status": 200,
-      "sha256_html": "f169d17490df49b5fadc2adc279a76e81dd4db6ffd4b0e14773cafde91efe70e"
+      "sha256_html": "6942cfea91e61138158fd7312681debc3dcdd97549907c6cf5240f98e6082e76"
     }
   },
   "approved_list": {
     "display_start": 1,
     "display_end": 25,
-    "approved_list_total": 5445,
+    "approved_list_total": 5447,
     "recent_approvals": [
       {
         "manufacturer": "Kamito",
