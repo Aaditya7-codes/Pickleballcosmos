@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "observation_id": "PC-PADDLE-WATCH-20261202-122657Z",
-  "observed_at_utc": "2026-12-02T12:26:57Z",
+  "observation_id": "PC-PADDLE-WATCH-20261203-163429Z",
+  "observed_at_utc": "2026-12-03T16:34:29Z",
   "publisher": "Pickleball Cosmos Editorial",
   "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
   "source_of_record": {
@@ -13,19 +13,34 @@
     "approved_paddle_list": {
       "url": "https://equipment.usapickleball.org/paddle-list/",
       "http_status": 200,
-      "sha256_html": "7940a8173fa8de6d3cff0c56d69304538f4f79227ed691cf8eb6c73f8486f5ad"
+      "sha256_html": "e38f601dc3c35ea8497fdcdcf705d14a2a2df2987c7e397839c10991d46e4d86"
     },
     "compliance_report": {
       "url": "https://equipment.usapickleball.org/compliance/",
       "http_status": 200,
-      "sha256_html": "6942cfea91e61138158fd7312681debc3dcdd97549907c6cf5240f98e6082e76"
+      "sha256_html": "c54c9ec6108eb5c2a9979d25d190409762f8398b53705f258363edc45a0bfae8"
     }
   },
   "approved_list": {
     "display_start": 1,
     "display_end": 25,
-    "approved_list_total": 5447,
+    "approved_list_total": 5450,
     "recent_approvals": [
+      {
+        "manufacturer": "Franklin Sports",
+        "model": "ALIGN CARBON",
+        "added_date": "2026-12-02"
+      },
+      {
+        "manufacturer": "PICKBLITZ",
+        "model": "THUNDER",
+        "added_date": "2026-12-02"
+      },
+      {
+        "manufacturer": "Revolin",
+        "model": "Arc Hybrid",
+        "added_date": "2026-12-02"
+      },
       {
         "manufacturer": "Kamito",
         "model": "Alpha 3",
@@ -128,11 +143,6 @@
       },
       {
         "manufacturer": "Enhance Pickleball",
-        "model": "Echo Elongated",
-        "added_date": "2026-11-14"
-      },
-      {
-        "manufacturer": "Enhance Pickleball",
         "model": "Echo Widebody",
         "added_date": "2026-11-14"
       },
@@ -140,16 +150,6 @@
         "manufacturer": "Enhance Pickleball",
         "model": "Echo Hybrid",
         "added_date": "2026-11-14"
-      },
-      {
-        "manufacturer": "HAMR",
-        "model": "Claw",
-        "added_date": "2026-11-10"
-      },
-      {
-        "manufacturer": "SEPOIQ",
-        "model": "PULSE SERIES",
-        "added_date": "2026-11-10"
       }
     ]
   },

@@ -1,12 +1,14 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261129-214554Z`
-- Current observation: `PC-PADDLE-WATCH-20261202-122657Z`
-- Detected: `2026-12-02T12:26:57Z`
-- Approved-list total: `5445` → `5447` (+2)
+- Previous observation: `PC-PADDLE-WATCH-20261202-122657Z`
+- Current observation: `PC-PADDLE-WATCH-20261203-163429Z`
+- Detected: `2026-12-03T16:34:29Z`
+- Approved-list total: `5447` → `5450` (+3)
 
 ## New rows in monitored recent-approval window
-- None
+- 2026-12-02 — **Revolin** — Arc Hybrid
+- 2026-12-02 — **PICKBLITZ** — THUNDER
+- 2026-12-02 — **Franklin Sports** — ALIGN CARBON
 
 ## Compliance records added
 - None
