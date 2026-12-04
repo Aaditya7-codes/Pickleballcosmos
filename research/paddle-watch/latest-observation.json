@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "observation_id": "PC-PADDLE-WATCH-20261203-163429Z",
-  "observed_at_utc": "2026-12-03T16:34:29Z",
+  "observation_id": "PC-PADDLE-WATCH-20261204-215956Z",
+  "observed_at_utc": "2026-12-04T21:59:56Z",
   "publisher": "Pickleball Cosmos Editorial",
   "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
   "source_of_record": {
@@ -13,19 +13,59 @@
     "approved_paddle_list": {
       "url": "https://equipment.usapickleball.org/paddle-list/",
       "http_status": 200,
-      "sha256_html": "e38f601dc3c35ea8497fdcdcf705d14a2a2df2987c7e397839c10991d46e4d86"
+      "sha256_html": "cefd760c40682bea850e0ecef79bf52106efbf4890456bf2bc67ef8de3aa14ab"
     },
     "compliance_report": {
       "url": "https://equipment.usapickleball.org/compliance/",
       "http_status": 200,
-      "sha256_html": "c54c9ec6108eb5c2a9979d25d190409762f8398b53705f258363edc45a0bfae8"
+      "sha256_html": "5dcafa587429857941fff1c40c5cbd1704f3412b84cad83d134d96729103ce91"
     }
   },
   "approved_list": {
     "display_start": 1,
     "display_end": 25,
-    "approved_list_total": 5450,
+    "approved_list_total": 5459,
     "recent_approvals": [
+      {
+        "manufacturer": "Avoura",
+        "model": "Solamar",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "GRÜVN",
+        "model": "BRUZN-16X GRUV-GRIT",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "KLIPOK",
+        "model": "F7 PRO",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "Ligma Pickleball",
+        "model": "Enigma 16mm",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "MEHAU",
+        "model": "S6",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "REVED",
+        "model": "Legacy 2",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "Rizen",
+        "model": "Apex Hybrid 16mm",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "Zin9",
+        "model": "holy hellfire",
+        "added_date": "2026-12-03"
+      },
       {
         "manufacturer": "Franklin Sports",
         "model": "ALIGN CARBON",
@@ -110,46 +150,6 @@
         "manufacturer": "Hudef Sports",
         "model": "MAGE SXD1",
         "added_date": "2026-11-18"
-      },
-      {
-        "manufacturer": "neonic",
-        "model": "Drift Elongated",
-        "added_date": "2026-11-18"
-      },
-      {
-        "manufacturer": "NSCPK",
-        "model": "professional",
-        "added_date": "2026-11-18"
-      },
-      {
-        "manufacturer": "LIQIUMEI",
-        "model": "008 Strive",
-        "added_date": "2026-11-17"
-      },
-      {
-        "manufacturer": "NXTgen Sports Inc.",
-        "model": "Hydra2 Standard",
-        "added_date": "2026-11-17"
-      },
-      {
-        "manufacturer": "Trion",
-        "model": "V-5 POWERCOM 16MM",
-        "added_date": "2026-11-16"
-      },
-      {
-        "manufacturer": "VANWIN",
-        "model": "α Control",
-        "added_date": "2026-11-16"
-      },
-      {
-        "manufacturer": "Enhance Pickleball",
-        "model": "Echo Widebody",
-        "added_date": "2026-11-14"
-      },
-      {
-        "manufacturer": "Enhance Pickleball",
-        "model": "Echo Hybrid",
-        "added_date": "2026-11-14"
       }
     ]
   },
