@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "observation_id": "PC-PADDLE-WATCH-20261204-215956Z",
-  "observed_at_utc": "2026-12-04T21:59:56Z",
+  "observation_id": "PC-PADDLE-WATCH-20261205-215357Z",
+  "observed_at_utc": "2026-12-05T21:53:57Z",
   "publisher": "Pickleball Cosmos Editorial",
   "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
   "source_of_record": {
@@ -13,19 +13,29 @@
     "approved_paddle_list": {
       "url": "https://equipment.usapickleball.org/paddle-list/",
       "http_status": 200,
-      "sha256_html": "cefd760c40682bea850e0ecef79bf52106efbf4890456bf2bc67ef8de3aa14ab"
+      "sha256_html": "5272898d3b300facf43f2ca1760bf49124d0c28c8a1f6a834bce1b926a95906c"
     },
     "compliance_report": {
       "url": "https://equipment.usapickleball.org/compliance/",
       "http_status": 200,
-      "sha256_html": "5dcafa587429857941fff1c40c5cbd1704f3412b84cad83d134d96729103ce91"
+      "sha256_html": "f0871eee8917f48c32ce4806ac468e103c363d967ef6bac0e7e408e854e91574"
     }
   },
   "approved_list": {
     "display_start": 1,
     "display_end": 25,
-    "approved_list_total": 5459,
+    "approved_list_total": 5461,
     "recent_approvals": [
+      {
+        "manufacturer": "Six Zero",
+        "model": "Ruby Next Gem",
+        "added_date": "2026-12-04"
+      },
+      {
+        "manufacturer": "VEEKIKIVEE",
+        "model": "VK VELTRIX PRO",
+        "added_date": "2026-12-04"
+      },
       {
         "manufacturer": "Avoura",
         "model": "Solamar",
@@ -140,16 +150,6 @@
         "manufacturer": "ReAtoO",
         "model": "999k",
         "added_date": "2026-11-20"
-      },
-      {
-        "manufacturer": "NXTgen Sports Inc.",
-        "model": "Hydra2 Hybrid",
-        "added_date": "2026-11-19"
-      },
-      {
-        "manufacturer": "Hudef Sports",
-        "model": "MAGE SXD1",
-        "added_date": "2026-11-18"
       }
     ]
   },

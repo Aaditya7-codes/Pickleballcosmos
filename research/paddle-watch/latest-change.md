@@ -1,19 +1,13 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261203-163429Z`
-- Current observation: `PC-PADDLE-WATCH-20261204-215956Z`
-- Detected: `2026-12-04T21:59:56Z`
-- Approved-list total: `5450` → `5459` (+9)
+- Previous observation: `PC-PADDLE-WATCH-20261204-215956Z`
+- Current observation: `PC-PADDLE-WATCH-20261205-215357Z`
+- Detected: `2026-12-05T21:53:57Z`
+- Approved-list total: `5459` → `5461` (+2)
 
 ## New rows in monitored recent-approval window
-- 2026-12-03 — **Zin9** — holy hellfire
-- 2026-12-03 — **Rizen** — Apex Hybrid 16mm
-- 2026-12-03 — **REVED** — Legacy 2
-- 2026-12-03 — **MEHAU** — S6
-- 2026-12-03 — **Ligma Pickleball** — Enigma 16mm
-- 2026-12-03 — **KLIPOK** — F7 PRO
-- 2026-12-03 — **GRÜVN** — BRUZN-16X GRUV-GRIT
-- 2026-12-03 — **Avoura** — Solamar
+- 2026-12-04 — **VEEKIKIVEE** — VK VELTRIX PRO
+- 2026-12-04 — **Six Zero** — Ruby Next Gem
 
 ## Compliance records added
 - None

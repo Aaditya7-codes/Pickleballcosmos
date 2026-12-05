@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "previous_observation_id": "PC-PADDLE-WATCH-20261204-215956Z",
+  "current_observation_id": "PC-PADDLE-WATCH-20261205-215357Z",
+  "detected_at_utc": "2026-12-05T21:53:57Z",
+  "has_substantive_change": true,
+  "new_rows_in_recent_approval_window": [
+    {
+      "manufacturer": "VEEKIKIVEE",
+      "model": "VK VELTRIX PRO",
+      "added_date": "2026-12-04"
+    },
+    {
+      "manufacturer": "Six Zero",
+      "model": "Ruby Next Gem",
+      "added_date": "2026-12-04"
+    }
+  ],
+  "rows_rolled_off_recent_approval_window": [
+    {
+      "manufacturer": "NXTgen Sports Inc.",
+      "model": "Hydra2 Hybrid",
+      "added_date": "2026-11-19"
+    },
+    {
+      "manufacturer": "Hudef Sports",
+      "model": "MAGE SXD1",
+      "added_date": "2026-11-18"
+    }
+  ],
+  "approved_list_total_before": 5459,
+  "approved_list_total_after": 5461,
+  "approved_list_total_delta": 2,
+  "compliance_records_added": [],
+  "compliance_records_no_longer_listed": [],
+  "compliance_record_status_or_date_changes": [],
+  "interpretation_guardrails": [
+    "A recent approval row rolling off the first page is not evidence of decertification.",
+    "A decrease in the total approved-list count does not identify which model changed status.",
+    "A compliance record no longer appearing is not automatically classified as resolved.",
+    "Only USA Pickleball's published status wording is carried into editorial review."
+  ]
+}
