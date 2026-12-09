@@ -1,13 +1,14 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261204-215956Z`
-- Current observation: `PC-PADDLE-WATCH-20261205-215357Z`
-- Detected: `2026-12-05T21:53:57Z`
-- Approved-list total: `5459` → `5461` (+2)
+- Previous observation: `PC-PADDLE-WATCH-20261205-215357Z`
+- Current observation: `PC-PADDLE-WATCH-20261209-004144Z`
+- Detected: `2026-12-09T00:41:44Z`
+- Approved-list total: `5461` → `5464` (+3)
 
 ## New rows in monitored recent-approval window
-- 2026-12-04 — **VEEKIKIVEE** — VK VELTRIX PRO
-- 2026-12-04 — **Six Zero** — Ruby Next Gem
+- 2026-12-07 — **Hit pickleball** — Mars Aurora
+- 2026-12-07 — **Hit pickleball** — ice
+- 2026-12-07 — **CYCLOTRON** — VOLT 002
 
 ## Compliance records added
 - None

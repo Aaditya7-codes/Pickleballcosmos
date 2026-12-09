@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "observation_id": "PC-PADDLE-WATCH-20261205-215357Z",
-  "observed_at_utc": "2026-12-05T21:53:57Z",
+  "observation_id": "PC-PADDLE-WATCH-20261209-004144Z",
+  "observed_at_utc": "2026-12-09T00:41:44Z",
   "publisher": "Pickleball Cosmos Editorial",
   "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
   "source_of_record": {
@@ -13,19 +13,34 @@
     "approved_paddle_list": {
       "url": "https://equipment.usapickleball.org/paddle-list/",
       "http_status": 200,
-      "sha256_html": "5272898d3b300facf43f2ca1760bf49124d0c28c8a1f6a834bce1b926a95906c"
+      "sha256_html": "434a47aa979d5958466b628b5b45025a1c007d33f6d884359fd17008652f3d8a"
     },
     "compliance_report": {
       "url": "https://equipment.usapickleball.org/compliance/",
       "http_status": 200,
-      "sha256_html": "f0871eee8917f48c32ce4806ac468e103c363d967ef6bac0e7e408e854e91574"
+      "sha256_html": "457cc2f090044e8cd63b92f9f157680759baa1beeac67d1466864c9a8e8855ff"
     }
   },
   "approved_list": {
     "display_start": 1,
     "display_end": 25,
-    "approved_list_total": 5461,
+    "approved_list_total": 5464,
     "recent_approvals": [
+      {
+        "manufacturer": "CYCLOTRON",
+        "model": "VOLT 002",
+        "added_date": "2026-12-07"
+      },
+      {
+        "manufacturer": "Hit pickleball",
+        "model": "Mars Aurora",
+        "added_date": "2026-12-07"
+      },
+      {
+        "manufacturer": "Hit pickleball",
+        "model": "ice",
+        "added_date": "2026-12-07"
+      },
       {
         "manufacturer": "Six Zero",
         "model": "Ruby Next Gem",
@@ -134,21 +149,6 @@
       {
         "manufacturer": "ATHLETIQ",
         "model": "Titan",
-        "added_date": "2026-11-20"
-      },
-      {
-        "manufacturer": "Luzz",
-        "model": "INFERNO2 M3",
-        "added_date": "2026-11-20"
-      },
-      {
-        "manufacturer": "Pantherspin",
-        "model": "LIGHTNING 007",
-        "added_date": "2026-11-20"
-      },
-      {
-        "manufacturer": "ReAtoO",
-        "model": "999k",
         "added_date": "2026-11-20"
       }
     ]
