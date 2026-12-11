@@ -1,14 +1,14 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261205-215357Z`
-- Current observation: `PC-PADDLE-WATCH-20261209-004144Z`
-- Detected: `2026-12-09T00:41:44Z`
-- Approved-list total: `5461` → `5464` (+3)
+- Previous observation: `PC-PADDLE-WATCH-20261209-004144Z`
+- Current observation: `PC-PADDLE-WATCH-20261211-070753Z`
+- Detected: `2026-12-11T07:07:53Z`
+- Approved-list total: `5464` → `5468` (+4)
 
 ## New rows in monitored recent-approval window
-- 2026-12-07 — **Hit pickleball** — Mars Aurora
-- 2026-12-07 — **Hit pickleball** — ice
-- 2026-12-07 — **CYCLOTRON** — VOLT 002
+- 2026-12-10 — **X SPAK** — Pro 6.0S FLASH
+- 2026-12-09 — **Trion** — V-TAN SPEED 16MM
+- 2026-12-09 — **Magneri** — Strike
 
 ## Compliance records added
 - None

@@ -1,0 +1,201 @@
+{
+  "schema_version": "1.0",
+  "observation_id": "PC-PADDLE-WATCH-20261211-070753Z",
+  "observed_at_utc": "2026-12-11T07:07:53Z",
+  "publisher": "Pickleball Cosmos Editorial",
+  "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
+  "source_of_record": {
+    "approved_paddle_list": "https://equipment.usapickleball.org/paddle-list/",
+    "compliance_report": "https://equipment.usapickleball.org/compliance/",
+    "equipment_faq": "https://equipment.usapickleball.org/equipment-submission-faq/"
+  },
+  "source_evidence": {
+    "approved_paddle_list": {
+      "url": "https://equipment.usapickleball.org/paddle-list/",
+      "http_status": 200,
+      "sha256_html": "6df1d6208327f0c4afa29775384525cdf6d4d8159ea78a2733328309d21215e2"
+    },
+    "compliance_report": {
+      "url": "https://equipment.usapickleball.org/compliance/",
+      "http_status": 200,
+      "sha256_html": "b10a7ec8e2f6091f6324736abf811551a95a7521f5999689febc0c6674a1819d"
+    }
+  },
+  "approved_list": {
+    "display_start": 1,
+    "display_end": 25,
+    "approved_list_total": 5468,
+    "recent_approvals": [
+      {
+        "manufacturer": "X SPAK",
+        "model": "Pro 6.0S FLASH",
+        "added_date": "2026-12-10"
+      },
+      {
+        "manufacturer": "Magneri",
+        "model": "Strike",
+        "added_date": "2026-12-09"
+      },
+      {
+        "manufacturer": "Trion",
+        "model": "V-TAN SPEED 16MM",
+        "added_date": "2026-12-09"
+      },
+      {
+        "manufacturer": "CYCLOTRON",
+        "model": "VOLT 002",
+        "added_date": "2026-12-07"
+      },
+      {
+        "manufacturer": "Hit pickleball",
+        "model": "ice",
+        "added_date": "2026-12-07"
+      },
+      {
+        "manufacturer": "Hit pickleball",
+        "model": "Mars Aurora",
+        "added_date": "2026-12-07"
+      },
+      {
+        "manufacturer": "Six Zero",
+        "model": "Ruby Next Gem",
+        "added_date": "2026-12-04"
+      },
+      {
+        "manufacturer": "VEEKIKIVEE",
+        "model": "VK VELTRIX PRO",
+        "added_date": "2026-12-04"
+      },
+      {
+        "manufacturer": "Avoura",
+        "model": "Solamar",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "GRÜVN",
+        "model": "BRUZN-16X GRUV-GRIT",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "KLIPOK",
+        "model": "F7 PRO",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "Ligma Pickleball",
+        "model": "Enigma 16mm",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "MEHAU",
+        "model": "S6",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "REVED",
+        "model": "Legacy 2",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "Rizen",
+        "model": "Apex Hybrid 16mm",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "Zin9",
+        "model": "holy hellfire",
+        "added_date": "2026-12-03"
+      },
+      {
+        "manufacturer": "Franklin Sports",
+        "model": "ALIGN CARBON",
+        "added_date": "2026-12-02"
+      },
+      {
+        "manufacturer": "PICKBLITZ",
+        "model": "THUNDER",
+        "added_date": "2026-12-02"
+      },
+      {
+        "manufacturer": "Revolin",
+        "model": "Arc Hybrid",
+        "added_date": "2026-12-02"
+      },
+      {
+        "manufacturer": "Kamito",
+        "model": "Alpha 3",
+        "added_date": "2026-11-29"
+      },
+      {
+        "manufacturer": "Vatic Pro",
+        "model": "V-Sol Ace Flash SH 16mm",
+        "added_date": "2026-11-29"
+      },
+      {
+        "manufacturer": "X SPAK",
+        "model": "GRITSAND 1.0",
+        "added_date": "2026-11-29"
+      },
+      {
+        "manufacturer": "RPM Pickleball",
+        "model": "Diesel216",
+        "added_date": "2026-11-24"
+      },
+      {
+        "manufacturer": "X SPAK",
+        "model": "ExtraSpin-2.0",
+        "added_date": "2026-11-24"
+      },
+      {
+        "manufacturer": "RPM Pickleball",
+        "model": "Diesel112",
+        "added_date": "2026-11-23"
+      }
+    ]
+  },
+  "compliance_report": {
+    "display_start": 1,
+    "display_end": 5,
+    "compliance_total": 5,
+    "compliance_board": [
+      {
+        "brand": "Proton Sports Inc",
+        "models": "Series Three Project Peacock - S3PE15",
+        "report_date": "2026-05-28",
+        "status": "Under Investigation"
+      },
+      {
+        "brand": "Speedup",
+        "models": "Tide 14S",
+        "report_date": "2026-05-27",
+        "status": "Under Investigation"
+      },
+      {
+        "brand": "Facolos",
+        "models": "Pro Series - Elite X",
+        "report_date": "2026-03-24",
+        "status": "Removed from USAP Approved List"
+      },
+      {
+        "brand": "R.A.W. Reign and Win",
+        "models": "Multiple",
+        "report_date": "2026-03-11",
+        "status": "Compliance Issue Resolved"
+      },
+      {
+        "brand": "Six Zero",
+        "models": "Ruby Pro 14MM",
+        "report_date": "2025-11-20",
+        "status": "Under Investigation"
+      }
+    ]
+  },
+  "editorial_guardrails": [
+    "USA Pickleball's live database remains the source of record for sanctioned-play eligibility.",
+    "Rows leaving the recent-approval window are not removals or decertifications.",
+    "A compliance record disappearing from the board is not automatically resolved.",
+    "Under Investigation is not equivalent to Removed from USAP Approved List.",
+    "Approval is a compliance status, not a Pickleball Cosmos performance test or endorsement.",
+    "The monitor detects changes; editorial conclusions require verification before publication."
+  ]
+}
