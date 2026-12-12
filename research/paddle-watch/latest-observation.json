@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "observation_id": "PC-PADDLE-WATCH-20261211-070753Z",
-  "observed_at_utc": "2026-12-11T07:07:53Z",
+  "observation_id": "PC-PADDLE-WATCH-20261212-070400Z",
+  "observed_at_utc": "2026-12-12T07:04:00Z",
   "publisher": "Pickleball Cosmos Editorial",
   "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
   "source_of_record": {
@@ -13,23 +13,28 @@
     "approved_paddle_list": {
       "url": "https://equipment.usapickleball.org/paddle-list/",
       "http_status": 200,
-      "sha256_html": "6df1d6208327f0c4afa29775384525cdf6d4d8159ea78a2733328309d21215e2"
+      "sha256_html": "bd56842472b151590b528e51d0301cddf255322087fad5b8c118066505e1945b"
     },
     "compliance_report": {
       "url": "https://equipment.usapickleball.org/compliance/",
       "http_status": 200,
-      "sha256_html": "b10a7ec8e2f6091f6324736abf811551a95a7521f5999689febc0c6674a1819d"
+      "sha256_html": "51482a60432db070fc2c1c2ee2a04cf7e5af47ce872d4af6d6b0389a7cc6fba5"
     }
   },
   "approved_list": {
     "display_start": 1,
     "display_end": 25,
-    "approved_list_total": 5468,
+    "approved_list_total": 5469,
     "recent_approvals": [
       {
         "manufacturer": "X SPAK",
         "model": "Pro 6.0S FLASH",
         "added_date": "2026-12-10"
+      },
+      {
+        "manufacturer": "Aireo",
+        "model": "Cyclone 301102",
+        "added_date": "2026-12-09"
       },
       {
         "manufacturer": "Magneri",
@@ -145,11 +150,6 @@
         "manufacturer": "X SPAK",
         "model": "ExtraSpin-2.0",
         "added_date": "2026-11-24"
-      },
-      {
-        "manufacturer": "RPM Pickleball",
-        "model": "Diesel112",
-        "added_date": "2026-11-23"
       }
     ]
   },

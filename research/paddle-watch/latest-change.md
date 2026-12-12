@@ -1,14 +1,12 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261209-004144Z`
-- Current observation: `PC-PADDLE-WATCH-20261211-070753Z`
-- Detected: `2026-12-11T07:07:53Z`
-- Approved-list total: `5464` → `5468` (+4)
+- Previous observation: `PC-PADDLE-WATCH-20261211-070753Z`
+- Current observation: `PC-PADDLE-WATCH-20261212-070400Z`
+- Detected: `2026-12-12T07:04:00Z`
+- Approved-list total: `5468` → `5469` (+1)
 
 ## New rows in monitored recent-approval window
-- 2026-12-10 — **X SPAK** — Pro 6.0S FLASH
-- 2026-12-09 — **Trion** — V-TAN SPEED 16MM
-- 2026-12-09 — **Magneri** — Strike
+- 2026-12-09 — **Aireo** — Cyclone 301102
 
 ## Compliance records added
 - None
