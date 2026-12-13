@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "observation_id": "PC-PADDLE-WATCH-20261212-070400Z",
-  "observed_at_utc": "2026-12-12T07:04:00Z",
+  "observation_id": "PC-PADDLE-WATCH-20261213-053651Z",
+  "observed_at_utc": "2026-12-13T05:36:51Z",
   "publisher": "Pickleball Cosmos Editorial",
   "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
   "source_of_record": {
@@ -13,19 +13,24 @@
     "approved_paddle_list": {
       "url": "https://equipment.usapickleball.org/paddle-list/",
       "http_status": 200,
-      "sha256_html": "bd56842472b151590b528e51d0301cddf255322087fad5b8c118066505e1945b"
+      "sha256_html": "73f3d0daa7c25e77033a3295f9316032d9d3dc890a573097edf38978814950db"
     },
     "compliance_report": {
       "url": "https://equipment.usapickleball.org/compliance/",
       "http_status": 200,
-      "sha256_html": "51482a60432db070fc2c1c2ee2a04cf7e5af47ce872d4af6d6b0389a7cc6fba5"
+      "sha256_html": "c651fe05b7478136c43056737ffe30be7ae59784bfdb54d9b522ee4aae3a4e05"
     }
   },
   "approved_list": {
     "display_start": 1,
     "display_end": 25,
-    "approved_list_total": 5469,
+    "approved_list_total": 5470,
     "recent_approvals": [
+      {
+        "manufacturer": "Luzz",
+        "model": "GLIDER M1",
+        "added_date": "2026-12-11"
+      },
       {
         "manufacturer": "X SPAK",
         "model": "Pro 6.0S FLASH",
@@ -144,11 +149,6 @@
       {
         "manufacturer": "RPM Pickleball",
         "model": "Diesel216",
-        "added_date": "2026-11-24"
-      },
-      {
-        "manufacturer": "X SPAK",
-        "model": "ExtraSpin-2.0",
         "added_date": "2026-11-24"
       }
     ]

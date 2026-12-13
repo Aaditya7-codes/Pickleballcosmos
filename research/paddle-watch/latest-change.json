@@ -1,25 +1,25 @@
 {
   "schema_version": "1.0",
-  "previous_observation_id": "PC-PADDLE-WATCH-20261211-070753Z",
-  "current_observation_id": "PC-PADDLE-WATCH-20261212-070400Z",
-  "detected_at_utc": "2026-12-12T07:04:00Z",
+  "previous_observation_id": "PC-PADDLE-WATCH-20261212-070400Z",
+  "current_observation_id": "PC-PADDLE-WATCH-20261213-053651Z",
+  "detected_at_utc": "2026-12-13T05:36:51Z",
   "has_substantive_change": true,
   "new_rows_in_recent_approval_window": [
     {
-      "manufacturer": "Aireo",
-      "model": "Cyclone 301102",
-      "added_date": "2026-12-09"
+      "manufacturer": "Luzz",
+      "model": "GLIDER M1",
+      "added_date": "2026-12-11"
     }
   ],
   "rows_rolled_off_recent_approval_window": [
     {
-      "manufacturer": "RPM Pickleball",
-      "model": "Diesel112",
-      "added_date": "2026-11-23"
+      "manufacturer": "X SPAK",
+      "model": "ExtraSpin-2.0",
+      "added_date": "2026-11-24"
     }
   ],
-  "approved_list_total_before": 5468,
-  "approved_list_total_after": 5469,
+  "approved_list_total_before": 5469,
+  "approved_list_total_after": 5470,
   "approved_list_total_delta": 1,
   "compliance_records_added": [],
   "compliance_records_no_longer_listed": [],
