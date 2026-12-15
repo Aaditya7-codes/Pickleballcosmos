@@ -1,12 +1,12 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261212-070400Z`
-- Current observation: `PC-PADDLE-WATCH-20261213-053651Z`
-- Detected: `2026-12-13T05:36:51Z`
-- Approved-list total: `5469` → `5470` (+1)
+- Previous observation: `PC-PADDLE-WATCH-20261213-053651Z`
+- Current observation: `PC-PADDLE-WATCH-20261215-112637Z`
+- Detected: `2026-12-15T11:26:37Z`
+- Approved-list total: `5470` → `5471` (+1)
 
 ## New rows in monitored recent-approval window
-- 2026-12-11 — **Luzz** — GLIDER M1
+- 2026-12-14 — **Fang** — Fang 1
 
 ## Compliance records added
 - None

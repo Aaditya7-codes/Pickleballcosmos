@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "observation_id": "PC-PADDLE-WATCH-20261213-053651Z",
-  "observed_at_utc": "2026-12-13T05:36:51Z",
+  "observation_id": "PC-PADDLE-WATCH-20261215-112637Z",
+  "observed_at_utc": "2026-12-15T11:26:37Z",
   "publisher": "Pickleball Cosmos Editorial",
   "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
   "source_of_record": {
@@ -13,19 +13,24 @@
     "approved_paddle_list": {
       "url": "https://equipment.usapickleball.org/paddle-list/",
       "http_status": 200,
-      "sha256_html": "73f3d0daa7c25e77033a3295f9316032d9d3dc890a573097edf38978814950db"
+      "sha256_html": "4bf8ad3b3c00ae222f2784d36946abf75935a885e1a414295ccee8c6855112ca"
     },
     "compliance_report": {
       "url": "https://equipment.usapickleball.org/compliance/",
       "http_status": 200,
-      "sha256_html": "c651fe05b7478136c43056737ffe30be7ae59784bfdb54d9b522ee4aae3a4e05"
+      "sha256_html": "9544f028531b828eff99afc074f65f9cd57673434cd09d8a125f76a3f1485f4f"
     }
   },
   "approved_list": {
     "display_start": 1,
     "display_end": 25,
-    "approved_list_total": 5470,
+    "approved_list_total": 5471,
     "recent_approvals": [
+      {
+        "manufacturer": "Fang",
+        "model": "Fang 1",
+        "added_date": "2026-12-14"
+      },
       {
         "manufacturer": "Luzz",
         "model": "GLIDER M1",
@@ -145,11 +150,6 @@
         "manufacturer": "X SPAK",
         "model": "GRITSAND 1.0",
         "added_date": "2026-11-29"
-      },
-      {
-        "manufacturer": "RPM Pickleball",
-        "model": "Diesel216",
-        "added_date": "2026-11-24"
       }
     ]
   },
