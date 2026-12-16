@@ -1,12 +1,12 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261213-053651Z`
-- Current observation: `PC-PADDLE-WATCH-20261215-112637Z`
-- Detected: `2026-12-15T11:26:37Z`
-- Approved-list total: `5470` → `5471` (+1)
+- Previous observation: `PC-PADDLE-WATCH-20261215-112637Z`
+- Current observation: `PC-PADDLE-WATCH-20261216-221205Z`
+- Detected: `2026-12-16T22:12:05Z`
+- Approved-list total: `5471` → `5472` (+1)
 
 ## New rows in monitored recent-approval window
-- 2026-12-14 — **Fang** — Fang 1
+- None
 
 ## Compliance records added
 - None
