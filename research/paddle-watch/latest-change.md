@@ -1,12 +1,15 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261215-112637Z`
-- Current observation: `PC-PADDLE-WATCH-20261216-221205Z`
-- Detected: `2026-12-16T22:12:05Z`
-- Approved-list total: `5471` → `5472` (+1)
+- Previous observation: `PC-PADDLE-WATCH-20261216-221205Z`
+- Current observation: `PC-PADDLE-WATCH-20261217-190020Z`
+- Detected: `2026-12-17T19:00:20Z`
+- Approved-list total: `5472` → `5476` (+4)
 
 ## New rows in monitored recent-approval window
-- None
+- 2026-12-16 — **STARVIE** — Wild Pro
+- 2026-12-16 — **STARVIE** — Rebel Pro
+- 2026-12-16 — **Ronbus** — Refoam 2 R6.16
+- 2026-12-16 — **Ronbus** — Refoam 2 R2.16
 
 ## Compliance records added
 - None
