@@ -1,56 +1,76 @@
 {
   "schema_version": "1.0",
-  "previous_observation_id": "PC-PADDLE-WATCH-20261216-221205Z",
-  "current_observation_id": "PC-PADDLE-WATCH-20261217-190020Z",
-  "detected_at_utc": "2026-12-17T19:00:20Z",
+  "previous_observation_id": "PC-PADDLE-WATCH-20261217-190020Z",
+  "current_observation_id": "PC-PADDLE-WATCH-20261219-182549Z",
+  "detected_at_utc": "2026-12-19T18:25:49Z",
   "has_substantive_change": true,
   "new_rows_in_recent_approval_window": [
     {
-      "manufacturer": "STARVIE",
-      "model": "Wild Pro",
-      "added_date": "2026-12-16"
+      "manufacturer": "YVmove",
+      "model": "GRAVITY 700",
+      "added_date": "2026-12-17"
     },
     {
-      "manufacturer": "STARVIE",
-      "model": "Rebel Pro",
-      "added_date": "2026-12-16"
+      "manufacturer": "Kasaca",
+      "model": "SKCTP024",
+      "added_date": "2026-12-17"
     },
     {
-      "manufacturer": "Ronbus",
-      "model": "Refoam 2 R6.16",
-      "added_date": "2026-12-16"
+      "manufacturer": "Dinkly",
+      "model": "Fusion Hybrid",
+      "added_date": "2026-12-17"
     },
     {
-      "manufacturer": "Ronbus",
-      "model": "Refoam 2 R2.16",
-      "added_date": "2026-12-16"
+      "manufacturer": "diNGKsports, Inc.",
+      "model": "VIPER PRO",
+      "added_date": "2026-12-17"
+    },
+    {
+      "manufacturer": "Chapman Pickleball",
+      "model": "Bolt",
+      "added_date": "2026-12-17"
+    },
+    {
+      "manufacturer": "Black Knight PH",
+      "model": "Magnum",
+      "added_date": "2026-12-17"
     }
   ],
   "rows_rolled_off_recent_approval_window": [
     {
-      "manufacturer": "Revolin",
-      "model": "Arc Hybrid",
+      "manufacturer": "Zin9",
+      "model": "holy hellfire",
+      "added_date": "2026-12-03"
+    },
+    {
+      "manufacturer": "Rizen",
+      "model": "Apex Hybrid 16mm",
+      "added_date": "2026-12-03"
+    },
+    {
+      "manufacturer": "REVED",
+      "model": "Legacy 2",
+      "added_date": "2026-12-03"
+    },
+    {
+      "manufacturer": "MEHAU",
+      "model": "S6",
+      "added_date": "2026-12-03"
+    },
+    {
+      "manufacturer": "PICKBLITZ",
+      "model": "THUNDER",
       "added_date": "2026-12-02"
     },
     {
-      "manufacturer": "X SPAK",
-      "model": "GRITSAND 1.0",
-      "added_date": "2026-11-29"
-    },
-    {
-      "manufacturer": "Vatic Pro",
-      "model": "V-Sol Ace Flash SH 16mm",
-      "added_date": "2026-11-29"
-    },
-    {
-      "manufacturer": "Kamito",
-      "model": "Alpha 3",
-      "added_date": "2026-11-29"
+      "manufacturer": "Franklin Sports",
+      "model": "ALIGN CARBON",
+      "added_date": "2026-12-02"
     }
   ],
-  "approved_list_total_before": 5472,
-  "approved_list_total_after": 5476,
-  "approved_list_total_delta": 4,
+  "approved_list_total_before": 5476,
+  "approved_list_total_after": 5482,
+  "approved_list_total_delta": 6,
   "compliance_records_added": [],
   "compliance_records_no_longer_listed": [],
   "compliance_record_status_or_date_changes": [],

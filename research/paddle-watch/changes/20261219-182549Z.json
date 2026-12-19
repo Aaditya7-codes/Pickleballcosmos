@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "previous_observation_id": "PC-PADDLE-WATCH-20261217-190020Z",
+  "current_observation_id": "PC-PADDLE-WATCH-20261219-182549Z",
+  "detected_at_utc": "2026-12-19T18:25:49Z",
+  "has_substantive_change": true,
+  "new_rows_in_recent_approval_window": [
+    {
+      "manufacturer": "YVmove",
+      "model": "GRAVITY 700",
+      "added_date": "2026-12-17"
+    },
+    {
+      "manufacturer": "Kasaca",
+      "model": "SKCTP024",
+      "added_date": "2026-12-17"
+    },
+    {
+      "manufacturer": "Dinkly",
+      "model": "Fusion Hybrid",
+      "added_date": "2026-12-17"
+    },
+    {
+      "manufacturer": "diNGKsports, Inc.",
+      "model": "VIPER PRO",
+      "added_date": "2026-12-17"
+    },
+    {
+      "manufacturer": "Chapman Pickleball",
+      "model": "Bolt",
+      "added_date": "2026-12-17"
+    },
+    {
+      "manufacturer": "Black Knight PH",
+      "model": "Magnum",
+      "added_date": "2026-12-17"
+    }
+  ],
+  "rows_rolled_off_recent_approval_window": [
+    {
+      "manufacturer": "Zin9",
+      "model": "holy hellfire",
+      "added_date": "2026-12-03"
+    },
+    {
+      "manufacturer": "Rizen",
+      "model": "Apex Hybrid 16mm",
+      "added_date": "2026-12-03"
+    },
+    {
+      "manufacturer": "REVED",
+      "model": "Legacy 2",
+      "added_date": "2026-12-03"
+    },
+    {
+      "manufacturer": "MEHAU",
+      "model": "S6",
+      "added_date": "2026-12-03"
+    },
+    {
+      "manufacturer": "PICKBLITZ",
+      "model": "THUNDER",
+      "added_date": "2026-12-02"
+    },
+    {
+      "manufacturer": "Franklin Sports",
+      "model": "ALIGN CARBON",
+      "added_date": "2026-12-02"
+    }
+  ],
+  "approved_list_total_before": 5476,
+  "approved_list_total_after": 5482,
+  "approved_list_total_delta": 6,
+  "compliance_records_added": [],
+  "compliance_records_no_longer_listed": [],
+  "compliance_record_status_or_date_changes": [],
+  "interpretation_guardrails": [
+    "A recent approval row rolling off the first page is not evidence of decertification.",
+    "A decrease in the total approved-list count does not identify which model changed status.",
+    "A compliance record no longer appearing is not automatically classified as resolved.",
+    "Only USA Pickleball's published status wording is carried into editorial review."
+  ]
+}
