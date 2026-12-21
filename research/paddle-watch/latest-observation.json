@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "observation_id": "PC-PADDLE-WATCH-20261219-182549Z",
-  "observed_at_utc": "2026-12-19T18:25:49Z",
+  "observation_id": "PC-PADDLE-WATCH-20261221-220419Z",
+  "observed_at_utc": "2026-12-21T22:04:19Z",
   "publisher": "Pickleball Cosmos Editorial",
   "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
   "source_of_record": {
@@ -13,19 +13,24 @@
     "approved_paddle_list": {
       "url": "https://equipment.usapickleball.org/paddle-list/",
       "http_status": 200,
-      "sha256_html": "7c1d991ccf57eaf2ec707ef9b871036e19e35c2d7fbdbd677245bfbac69050f7"
+      "sha256_html": "e69f58cc33209086b192bc4aac930b951321903f576a149bcb6114bd6d95637f"
     },
     "compliance_report": {
       "url": "https://equipment.usapickleball.org/compliance/",
       "http_status": 200,
-      "sha256_html": "b9374ea941250ac4e95f92d5f04c9f38fad25b3c8519371e5815297e394c656a"
+      "sha256_html": "b00cc061641b93f0569418d1aab542958899d9e2accde5eab481b7aa2801c598"
     }
   },
   "approved_list": {
     "display_start": 1,
     "display_end": 25,
-    "approved_list_total": 5482,
+    "approved_list_total": 5484,
     "recent_approvals": [
+      {
+        "manufacturer": "KONDOR Pickleball, LLC",
+        "model": "El Capitan 2.0",
+        "added_date": "2026-12-21"
+      },
       {
         "manufacturer": "Black Knight PH",
         "model": "Magnum",
@@ -58,22 +63,22 @@
       },
       {
         "manufacturer": "Ronbus",
-        "model": "Refoam 2 R2.16",
-        "added_date": "2026-12-16"
-      },
-      {
-        "manufacturer": "Ronbus",
         "model": "Refoam 2 R6.16",
         "added_date": "2026-12-16"
       },
       {
-        "manufacturer": "STARVIE",
-        "model": "Rebel Pro",
+        "manufacturer": "Ronbus",
+        "model": "Refoam 2 R2.16",
         "added_date": "2026-12-16"
       },
       {
         "manufacturer": "STARVIE",
         "model": "Wild Pro",
+        "added_date": "2026-12-16"
+      },
+      {
+        "manufacturer": "STARVIE",
+        "model": "Rebel Pro",
         "added_date": "2026-12-16"
       },
       {
@@ -144,11 +149,6 @@
       {
         "manufacturer": "KLIPOK",
         "model": "F7 PRO",
-        "added_date": "2026-12-03"
-      },
-      {
-        "manufacturer": "Ligma Pickleball",
-        "model": "Enigma 16mm",
         "added_date": "2026-12-03"
       }
     ]

@@ -1,17 +1,12 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261217-190020Z`
-- Current observation: `PC-PADDLE-WATCH-20261219-182549Z`
-- Detected: `2026-12-19T18:25:49Z`
-- Approved-list total: `5476` → `5482` (+6)
+- Previous observation: `PC-PADDLE-WATCH-20261219-182549Z`
+- Current observation: `PC-PADDLE-WATCH-20261221-220419Z`
+- Detected: `2026-12-21T22:04:19Z`
+- Approved-list total: `5482` → `5484` (+2)
 
 ## New rows in monitored recent-approval window
-- 2026-12-17 — **YVmove** — GRAVITY 700
-- 2026-12-17 — **Kasaca** — SKCTP024
-- 2026-12-17 — **Dinkly** — Fusion Hybrid
-- 2026-12-17 — **diNGKsports, Inc.** — VIPER PRO
-- 2026-12-17 — **Chapman Pickleball** — Bolt
-- 2026-12-17 — **Black Knight PH** — Magnum
+- 2026-12-21 — **KONDOR Pickleball, LLC** — El Capitan 2.0
 
 ## Compliance records added
 - None
