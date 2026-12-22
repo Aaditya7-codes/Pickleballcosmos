@@ -1,12 +1,12 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261219-182549Z`
-- Current observation: `PC-PADDLE-WATCH-20261221-220419Z`
-- Detected: `2026-12-21T22:04:19Z`
-- Approved-list total: `5482` → `5484` (+2)
+- Previous observation: `PC-PADDLE-WATCH-20261221-220419Z`
+- Current observation: `PC-PADDLE-WATCH-20261222-202537Z`
+- Detected: `2026-12-22T20:25:37Z`
+- Approved-list total: `5484` → `5500` (+16)
 
 ## New rows in monitored recent-approval window
-- 2026-12-21 — **KONDOR Pickleball, LLC** — El Capitan 2.0
+- None
 
 ## Compliance records added
 - None
