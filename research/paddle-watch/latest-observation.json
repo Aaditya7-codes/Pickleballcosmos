@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "observation_id": "PC-PADDLE-WATCH-20261222-202537Z",
-  "observed_at_utc": "2026-12-22T20:25:37Z",
+  "observation_id": "PC-PADDLE-WATCH-20261224-195850Z",
+  "observed_at_utc": "2026-12-24T19:58:50Z",
   "publisher": "Pickleball Cosmos Editorial",
   "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
   "source_of_record": {
@@ -13,19 +13,54 @@
     "approved_paddle_list": {
       "url": "https://equipment.usapickleball.org/paddle-list/",
       "http_status": 200,
-      "sha256_html": "c4bc9d8165343ec02cbd10f301e46d581c6f6f9709ba67483d9bf70eb2c34e9d"
+      "sha256_html": "b067955fcae62004c8c8806c2aada8ec8c353a4c872022ab28558edc8b44fde1"
     },
     "compliance_report": {
       "url": "https://equipment.usapickleball.org/compliance/",
       "http_status": 200,
-      "sha256_html": "ba1f56331b81a7b013554287b70dd228e359add55b7db76c34ee9e86a6b165fa"
+      "sha256_html": "81de986d0c1d4c7253603f24f7da6d26d58edb81aafddae459587b398259595e"
     }
   },
   "approved_list": {
     "display_start": 1,
     "display_end": 25,
-    "approved_list_total": 5500,
+    "approved_list_total": 5507,
     "recent_approvals": [
+      {
+        "manufacturer": "CPX",
+        "model": "Hyper+ 2",
+        "added_date": "2026-12-23"
+      },
+      {
+        "manufacturer": "Enflexy",
+        "model": "Hypernova",
+        "added_date": "2026-12-23"
+      },
+      {
+        "manufacturer": "Enflexy",
+        "model": "Pink Mjolnir",
+        "added_date": "2026-12-23"
+      },
+      {
+        "manufacturer": "Franklin Sports",
+        "model": "Carbon T71",
+        "added_date": "2026-12-23"
+      },
+      {
+        "manufacturer": "Konnek Sports LLC",
+        "model": "Throttle",
+        "added_date": "2026-12-23"
+      },
+      {
+        "manufacturer": "Pickletimes",
+        "model": "Signet",
+        "added_date": "2026-12-23"
+      },
+      {
+        "manufacturer": "Titan Pickleball",
+        "model": "Maximus Dynamic Foam",
+        "added_date": "2026-12-23"
+      },
       {
         "manufacturer": "KONDOR Pickleball, LLC",
         "model": "El Capitan 2.0",
@@ -115,41 +150,6 @@
         "manufacturer": "CYCLOTRON",
         "model": "VOLT 002",
         "added_date": "2026-12-07"
-      },
-      {
-        "manufacturer": "Hit pickleball",
-        "model": "ice",
-        "added_date": "2026-12-07"
-      },
-      {
-        "manufacturer": "Hit pickleball",
-        "model": "Mars Aurora",
-        "added_date": "2026-12-07"
-      },
-      {
-        "manufacturer": "Six Zero",
-        "model": "Ruby Next Gem",
-        "added_date": "2026-12-04"
-      },
-      {
-        "manufacturer": "VEEKIKIVEE",
-        "model": "VK VELTRIX PRO",
-        "added_date": "2026-12-04"
-      },
-      {
-        "manufacturer": "Avoura",
-        "model": "Solamar",
-        "added_date": "2026-12-03"
-      },
-      {
-        "manufacturer": "GRÜVN",
-        "model": "BRUZN-16X GRUV-GRIT",
-        "added_date": "2026-12-03"
-      },
-      {
-        "manufacturer": "KLIPOK",
-        "model": "F7 PRO",
-        "added_date": "2026-12-03"
       }
     ]
   },
