@@ -1,18 +1,12 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261222-202537Z`
-- Current observation: `PC-PADDLE-WATCH-20261224-195850Z`
-- Detected: `2026-12-24T19:58:50Z`
-- Approved-list total: `5500` → `5507` (+7)
+- Previous observation: `PC-PADDLE-WATCH-20261224-195850Z`
+- Current observation: `PC-PADDLE-WATCH-20261230-233234Z`
+- Detected: `2026-12-30T23:32:34Z`
+- Approved-list total: `5507` → `5507` (+0)
 
 ## New rows in monitored recent-approval window
-- 2026-12-23 — **Titan Pickleball** — Maximus Dynamic Foam
-- 2026-12-23 — **Pickletimes** — Signet
-- 2026-12-23 — **Konnek Sports LLC** — Throttle
-- 2026-12-23 — **Franklin Sports** — Carbon T71
-- 2026-12-23 — **Enflexy** — Pink Mjolnir
-- 2026-12-23 — **Enflexy** — Hypernova
-- 2026-12-23 — **CPX** — Hyper+ 2
+- 2026-12-31 — **WSI Paddles** — Testing Approved and Rejected
 
 ## Compliance records added
 - None
