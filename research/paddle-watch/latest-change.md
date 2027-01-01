@@ -1,12 +1,12 @@
 # Paddle Approval Watch — detected source change
 
-- Previous observation: `PC-PADDLE-WATCH-20261224-195850Z`
-- Current observation: `PC-PADDLE-WATCH-20261230-233234Z`
-- Detected: `2026-12-30T23:32:34Z`
-- Approved-list total: `5507` → `5507` (+0)
+- Previous observation: `PC-PADDLE-WATCH-20261230-233234Z`
+- Current observation: `PC-PADDLE-WATCH-20270101-212008Z`
+- Detected: `2027-01-01T21:20:08Z`
+- Approved-list total: `5507` → `5506` (-1)
 
 ## New rows in monitored recent-approval window
-- 2026-12-31 — **WSI Paddles** — Testing Approved and Rejected
+- 2026-12-07 — **CYCLOTRON** — VOLT 002
 
 ## Compliance records added
 - None

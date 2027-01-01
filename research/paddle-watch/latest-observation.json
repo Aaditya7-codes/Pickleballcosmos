@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "observation_id": "PC-PADDLE-WATCH-20261230-233234Z",
-  "observed_at_utc": "2026-12-30T23:32:34Z",
+  "observation_id": "PC-PADDLE-WATCH-20270101-212008Z",
+  "observed_at_utc": "2027-01-01T21:20:08Z",
   "publisher": "Pickleball Cosmos Editorial",
   "scope": "Newest visible USA Pickleball approval page plus the complete public Paddle Compliance Report; not a full database mirror.",
   "source_of_record": {
@@ -13,24 +13,19 @@
     "approved_paddle_list": {
       "url": "https://equipment.usapickleball.org/paddle-list/",
       "http_status": 200,
-      "sha256_html": "788ae780dd46b69c222fb77499b298135ff6e203dd1be55763af7b90c922bace"
+      "sha256_html": "e6253b105b600c5603d32a400ff2ce16ba33b15b23d99ad2f2ed6bf7f40c918d"
     },
     "compliance_report": {
       "url": "https://equipment.usapickleball.org/compliance/",
       "http_status": 200,
-      "sha256_html": "97336ad7d39450395dec1837d66acb14508605f2678af350197bd45f32e6ca84"
+      "sha256_html": "74508ff03f01f5dc21becf27e02835c85d5b8f06b1e9ff0dbee97a88165183f9"
     }
   },
   "approved_list": {
     "display_start": 1,
     "display_end": 25,
-    "approved_list_total": 5507,
+    "approved_list_total": 5506,
     "recent_approvals": [
-      {
-        "manufacturer": "WSI Paddles",
-        "model": "Testing Approved and Rejected",
-        "added_date": "2026-12-31"
-      },
       {
         "manufacturer": "CPX",
         "model": "Hyper+ 2",
@@ -150,6 +145,11 @@
         "manufacturer": "Trion",
         "model": "V-TAN SPEED 16MM",
         "added_date": "2026-12-09"
+      },
+      {
+        "manufacturer": "CYCLOTRON",
+        "model": "VOLT 002",
+        "added_date": "2026-12-07"
       }
     ]
   },
